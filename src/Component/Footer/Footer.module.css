@@ -1,0 +1,22 @@
+
+
+.Footer{
+     background-color: #2C3E50;
+     color: white;
+     padding: 40px;
+}
+
+.Footer i{
+
+   padding: 10px;
+    font-size: 20px;
+    margin: 5px;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+
+
+.pfooter{
+background-color: #1A252F;
+color:  white;
+}

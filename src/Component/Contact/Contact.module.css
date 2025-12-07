@@ -1,0 +1,40 @@
+
+
+
+
+.floatinginput {
+  position: relative;
+  width: 100%;
+}
+
+.floatinginput input {
+  width: 100%;
+  padding: 10px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+  font-size: 18px;
+}
+
+.floatinginput label {
+  position: absolute;
+  left: 10px;
+  bottom: 25px;
+  color: #777;
+  pointer-events: none;
+  transition: 0.3s ease;
+  font-size: 18px;
+}
+
+
+.floatinginput input:not(:placeholder-shown) + label {
+  bottom: 75px;
+  font-size: 14px;
+  color: #198754; 
+}
+
+.Contact{
+
+    margin-bottom: 100px;
+}
