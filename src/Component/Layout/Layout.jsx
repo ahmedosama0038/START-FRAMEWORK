@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router'
-import MyNavbar from '../MyNavbar/MyNavbar'
+import MyNavbar from '../myNavbar/MyNavbar'
+
 import Footer from '../Footer/Footer'
 
 export default function Layout() {
