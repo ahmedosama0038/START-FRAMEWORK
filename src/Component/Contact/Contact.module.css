@@ -36,12 +36,12 @@
 
 @media (max-width: 500px) {
   .floatinginput label {
-    bottom: 25px; /* Label قبل الكتابة */
+    bottom: 25px; 
     font-size: 16px;
   }
 
   .floatinginput input:not(:placeholder-shown) + label {
-    bottom: 75px; /* Label بعد الكتابة */
+    bottom: 75px; 
     font-size: 12px;
   }
 
