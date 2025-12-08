@@ -77,6 +77,18 @@
 p{
   margin-bottom: 0 !important;
 }
+
+
+@media (max-width: 768px) {
+ .form{
+
+width: 100% !important;
+
+ }
+
+  
+} 
+
 /* 
 .pfooter{
   margin: 0 !important;

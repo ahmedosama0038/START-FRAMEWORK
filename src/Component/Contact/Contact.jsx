@@ -5,7 +5,7 @@ export default function Contact() {
   return (
     <>
       
-<section className={`   ${ContactCss.Contact}`}  >
+<section className={`  ${ContactCss.Contact}`}  >
 <div className=' container my-5   py-5 ' >
 
 
@@ -18,7 +18,7 @@ textColor='#2C3E50'
 /> 
 
 
- <form className='  w-50 mx-auto mt-5  p-3    '>
+ <form className= {  `   ${ContactCss.form} w-50 mx-auto mt-5  p-3 `   } >
 
     
 
