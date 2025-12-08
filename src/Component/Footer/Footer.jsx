@@ -61,7 +61,7 @@ export default function Footer() {
 
 
       </footer>
-<p      className={`p-3 text-center ${FooterCss.pfooter}`}>Copyright © Your Website 2021</p>
+<p      className={`py-3 text-center ${FooterCss.pfooter}`}>Copyright © Your Website 2021</p>
 
 
     </>
