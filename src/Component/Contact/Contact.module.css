@@ -36,7 +36,7 @@
 
 @media (max-width: 500px) {
   .floatinginput label {
-    bottom: 8px; /* Label قبل الكتابة */
+    bottom: 12px; /* Label قبل الكتابة */
     font-size: 16px;
   }
 
