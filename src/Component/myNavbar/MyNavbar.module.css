@@ -1,0 +1,84 @@
+
+/* =======================
+   NAVBAR BASE STYLE
+======================= */
+.navbar {
+  background-color: #2C3E50;
+  transition: padding 0.3s ease;
+}
+
+.brand {
+  font-size: 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: white !important;
+}
+
+/* Active Link */
+.active {
+  background-color: rgb(26, 188, 156);
+  color: white !important;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+  box-shadow: 0 3px 8px rgba(26, 188, 156, 0.4);
+}
+
+
+
+a {
+  text-decoration: none !important;
+  font-weight: 900 !important;
+  color: white !important;
+}
+.navLink {
+  position: relative;
+  text-decoration: none;
+}
+
+.navLink::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0px;
+  height: 2px;
+  background-color: rgb(26, 188, 156);
+  transition: 0.3s;
+}
+
+.navLink:hover::after {
+  width: 60%;
+}
+
+
+
+
+
+
+
+/* =======================
+   MOBILE FIXES
+======================= */
+@media (max-width: 576px) {
+  .navbar {
+    padding: 6px 0 !important;
+  }
+
+  .brand {
+    font-size: 20px !important;
+  }
+
+  .toggler {
+    padding: 4px 6px !important;
+    border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  }
+
+  .togglerIcon {
+    filter: invert(1);
+    width: 22px !important;
+    height: 22px !important;
+  }
+}
+

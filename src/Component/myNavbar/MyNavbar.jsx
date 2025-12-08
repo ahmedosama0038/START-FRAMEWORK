@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react'
+import React, { useState,  useEffect } from 'react'
+import styles from "./MyNavbar.module.css";
 
 import { NavLink, Link } from "react-router-dom";
 
@@ -10,7 +11,7 @@ export default function MyNavbar() {
   useEffect(() => {
     function handleScroll() {
       if (window.scrollY > 40) {
-        setNavClass("p-2 ");
+        setNavClass("p-1 ");
       } else {
         setNavClass("p-4 ");
       }
@@ -23,47 +24,58 @@ export default function MyNavbar() {
 
   return (
     <>
-      <nav id='navbar' className={`navbar navbar-expand-lg  fixed-top   ${navClass}`}>
-        <div className="container-fluid">
-          <Link className="navbar-brand ms-5 text-uppercase" to={'/'}>Start Framework</Link>
+<nav id="navbar" className={`navbar navbar-expand-lg fixed-top ${navClass} ${styles.navbar}`}>
+  <div className="container-fluid">
 
-          <button
-            className="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
+    <Link className={`${styles.brand}`} to={'/'}>
+      Start Framework
+    </Link>
+
+    <button
+      className={`navbar-toggler ${styles.toggler}`}
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent"
+    >
+      <span className={`navbar-toggler-icon ${styles.togglerIcon}`}></span>
+    </button>
+
+    <div className="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul className="navbar-nav ms-auto me-5">
+
+        <li className="nav-item me-3">
+          <NavLink
+            className={({ isActive }) => isActive ? styles.active : "nav-link"}
+            to="/about"
           >
-            <span className="navbar-toggler-icon"></span>
-          </button>
+            ABOUT
+          </NavLink>
+        </li>
 
-          <div className="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul className="navbar-nav ms-auto me-5 mb-4 mb-lg-0">
+        <li className="nav-item me-3">
+          <NavLink
+            className={({ isActive }) => isActive ? styles.active : "nav-link"}
+            to="/portoflo"
+          >
+            PORTFOLIO
+          </NavLink>
+        </li>
 
-              <li className="nav-item me-4">
-                <NavLink className="nav-link " aria-current="page" to={'/about'}>
-                  ABOUT
-                </NavLink>
-              </li>
+        <li className="nav-item me-3">
+          <NavLink
+            className={({ isActive }) => isActive ? styles.active : "nav-link"}
+            to="/contact"
+          >
+            CONTACT
+          </NavLink>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
-              <li className="nav-item me-4">
-                <NavLink className="nav-link" to={'/portoflo'}>
-                  PORTFOLIO
-                </NavLink>
-              </li>
 
-              <li className="nav-item me-4">
-                <NavLink className="nav-link" to={'/contact'}>
-                 CONTACT
-                </NavLink>
-              </li>
-
-            </ul>
-          </div>
-        </div>
-      </nav>
+      
     </>
   )
 }

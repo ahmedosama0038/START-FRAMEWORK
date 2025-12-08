@@ -7,7 +7,7 @@ export default function Footer() {
 
 
 
-<div  className='  container p-5 '>
+<div  className='  container p-3 '>
     <div className=' row  '>
 
         
@@ -24,7 +24,7 @@ export default function Footer() {
 </div>
 
 <div className="col-md-4">
-<div className="iner text-center p-2">
+<div className="iner text-center p-1">
 
 <h3>AROUND THE WEB</h3>
 
@@ -61,7 +61,7 @@ export default function Footer() {
 
 
       </footer>
-<p      className={`p-4 text-center ${FooterCss.pfooter}`}>Copyright © Your Website 2021</p>
+<p      className={`p-3 text-center ${FooterCss.pfooter}`}>Copyright © Your Website 2021</p>
 
 
     </>

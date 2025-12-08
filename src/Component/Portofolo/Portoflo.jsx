@@ -21,21 +21,18 @@ const [selectedImg, setSelectedImg] = useState(null);
   return (
     <>
       
-<section className=' py-5 '>
+<section className=' py-5 '    >
 <div className=' container my-5'>
 
-<div className=' py-4'>
+<div className=''>
 
   <Ui
           title="portfolio component"
         textColor='#2C3E50'
- 
-  
-          className=" #2C3E50"
-        
+
            
         />
-<div className=' h-25  w-25 bg-danger'></div>
+
 
 </div>
 
@@ -65,11 +62,11 @@ const [selectedImg, setSelectedImg] = useState(null);
 
 {selectedImg && ( <div className={`${PortofloCss.modulclos}`}
   
-    onClick={() => setSelectedImg(null)} // يقفل لما تضغط برا
+    onClick={() => setSelectedImg(null)} 
   >
     <div className={`${PortofloCss.modul}`}
      
-      onClick={(e) => e.stopPropagation()} // مايقفلش لما تضغط جوه
+      onClick={(e) => e.stopPropagation()} 
     >
       <img
         src={selectedImg}

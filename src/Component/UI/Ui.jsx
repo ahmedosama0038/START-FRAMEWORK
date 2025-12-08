@@ -13,7 +13,7 @@ export default function Ui({ title, subtitle, iconClass,  textColor , lineColor 
 
 >
    
-<h2 className={'  fw-bold text-uppercase position-relative' }> {title}
+<h2 className={'  fw-bold text-uppercase ' }> {title}
    </h2>
 
 <i  className="fa-solid fa-star ui-icon"> {iconClass}</i>

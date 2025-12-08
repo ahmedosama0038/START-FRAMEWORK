@@ -8,7 +8,7 @@ export default function Home() {
 
 
   return (
-    <div id='Home' className=' py-5 d-flex justify-content-center align-items-center flex-column '>
+    <div id='Home' className='  '>
       
 <div className=' w-100 d-flex justify-content-center align-items-center my-5 imegg '>
     <img  className=' img-fluid w-25' src="https://routeegy.github.io/startFramework/assets/images/avataaars.svg" alt="" />
