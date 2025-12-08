@@ -34,6 +34,24 @@
   color: #198754; 
 }
 
+@media (max-width: 500px) {
+  .floatinginput label {
+    bottom: 8px; /* Label قبل الكتابة */
+    font-size: 16px;
+  }
+
+  .floatinginput input:not(:placeholder-shown) + label {
+    bottom: 35px; /* Label بعد الكتابة */
+    font-size: 12px;
+  }
+
+  .floatinginput input {
+    font-size: 16px;
+    padding: 8px 0;
+  }
+}
+
+
 .Contact{
     
     color: white;
