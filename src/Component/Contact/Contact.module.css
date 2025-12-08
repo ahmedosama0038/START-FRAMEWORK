@@ -36,12 +36,12 @@
 
 @media (max-width: 500px) {
   .floatinginput label {
-    bottom: 16px; /* Label قبل الكتابة */
+    bottom: 25px; /* Label قبل الكتابة */
     font-size: 16px;
   }
 
   .floatinginput input:not(:placeholder-shown) + label {
-    bottom: 35px; /* Label بعد الكتابة */
+    bottom: 75px; /* Label بعد الكتابة */
     font-size: 12px;
   }
 
@@ -70,4 +70,14 @@
  .Contact{
     padding-top: 120px;
   }
+
+  
 }
+
+p{
+  margin-bottom: 0 !important;
+}
+/* 
+.pfooter{
+  margin: 0 !important;
+} */
