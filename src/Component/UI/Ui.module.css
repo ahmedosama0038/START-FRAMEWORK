@@ -1,11 +1,6 @@
-
-
-.UI h2{
-
-    font-size: 40px;
+.UI h2 {
+  font-size: 40px;
 }
-
-
 
 @media (max-width: 600px) {
   .UI h2 {
@@ -19,8 +14,6 @@
   }
 }
 
-
-
 .uiline {
   display: flex;
   align-items: center;
@@ -33,9 +26,8 @@
   content: "";
   width: 80px;
   height: 3px;
-   background-color: var(--lineColor, #2C3E50); 
+  background-color: var(--lineColor, #2c3e50);
 }
-
 
 @media (max-width: 600px) {
   .uiline::before,

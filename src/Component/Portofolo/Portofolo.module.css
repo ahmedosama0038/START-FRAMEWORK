@@ -1,68 +1,50 @@
-
-
-
-.ilayr{
-
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-color: #1abc9c98;
-    opacity: 0;
-    transform: translateY(100px);
-    transition: all 0.5s ease-in-out;
-
+.ilayr {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #1abc9c98;
+  opacity: 0;
+  transform: translateY(100px);
+  transition: all 0.5s ease-in-out;
 }
 
-.iconn{
+.iconn {
   cursor: pointer;
-  font-size: 80px !important;                                                                         
-
+  font-size: 80px !important;
 }
 
-
-.ilayr:hover{
-
-    opacity: 1;
-     transform: translateY(0); 
+.ilayr:hover {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-
-
-
-
-.modulclos{
- position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background-color: rgba(0,0,0,0.7);
-      display: flex;
-     justify-content: center;
-      align-items: center;
-    z-index: 999;
-      cursor: pointer;
-
-
+.modulclos {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  cursor: pointer;
 }
 
-.modul{
-
- width: 50vw;
-        height: 50vh;
-        background: #fff;
-        overflow: hidden;
-        cursor: default;
-        border-radius: 10px;
-
+.modul {
+  width: 50vw;
+  height: 50vh;
+  background: #fff;
+  overflow: hidden;
+  cursor: default;
+  border-radius: 10px;
 }
 
-.modulImg{
-
- width: 100%;
- height: 100%;
-object-fit: cover;
-
+.modulImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }

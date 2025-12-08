@@ -1,7 +1,3 @@
-
-
-
-
 .floatinginput {
   position: relative;
   width: 100%;
@@ -27,21 +23,20 @@
   font-size: 18px;
 }
 
-
 .floatinginput input:not(:placeholder-shown) + label {
   bottom: 75px;
   font-size: 14px;
-  color: #198754; 
+  color: #198754;
 }
 
 @media (max-width: 500px) {
   .floatinginput label {
-    bottom: 25px; 
+    bottom: 25px;
     font-size: 16px;
   }
 
   .floatinginput input:not(:placeholder-shown) + label {
-    bottom: 75px; 
+    bottom: 75px;
     font-size: 12px;
   }
 
@@ -51,43 +46,30 @@
   }
 }
 
-
-.Contact{
-    
-    color: white;
-    min-height: 100vh;
+.Contact {
+  color: white;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   padding-top: 80px;
-
-   
 }
-
 
 @media (max-width: 768px) {
- 
- .Contact{
+  .Contact {
     padding-top: 120px;
   }
-
-  
 }
 
-p{
+p {
   margin-bottom: 0 !important;
 }
 
-
 @media (max-width: 768px) {
- .form{
-
-width: 100% !important;
-
- }
-
-  
-} 
+  .form {
+    width: 100% !important;
+  }
+}
 
 /* 
 .pfooter{
