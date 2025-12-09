@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Ui from "../UI/Ui";
 import PortofloCss from "./Portofolo.module.css";
+import { Modal } from "react-bootstrap";
 
 export default function Portoflo() {
   const [imegs] = useState([
@@ -36,32 +37,37 @@ export default function Portoflo() {
     },
   ]);
 
-  const [selectedImg, setSelectedImg] = useState(null);
+  const [modalShow, setModalShow] = useState(false);
+  const [activeImg, setActiveImg] = useState(null);
 
   return (
     <>
-      <section className=" py-5 ">
-        <div className=" container my-5">
-          <div className="">
+      <section className="py-5">
+        <div className="container my-5">
+          <div>
             <Ui title="portfolio component" textColor="#2C3E50" />
           </div>
 
           <div className="row g-4">
             {imegs.map((ietm, index) => (
-              <div className="col-md-4 position-relative">
-                <div className="iner position-relative  overflow-hidden shadow rounded">
+              <div key={index} className="col-md-4 position-relative">
+                <div className="iner position-relative overflow-hidden shadow rounded">
                   <img
                     src={ietm.img_covr}
-                    className=" img-fluid"
+                    className="img-fluid"
                     alt={ietm.title}
-                    key={index}
                   />
+
+                  {/* CLICK TO OPEN MODAL */}
                   <div
-                    onClick={() => setSelectedImg(ietm.img_covr)}
-                    className={`    d-flex justify-content-center align-items-center    ${PortofloCss.ilayr}  `}
+                    onClick={() => {
+                      setActiveImg(ietm.img_covr);
+                      setModalShow(true);
+                    }}
+                    className={`d-flex justify-content-center align-items-center ${PortofloCss.ilayr}`}
                   >
                     <i
-                      className={`   fa-solid fa-plus fs-1 fw-bold bg-transparent display-1 text-white   ${PortofloCss.iconn}`}
+                      className={`fa-solid fa-plus fs-1 fw-bold text-white ${PortofloCss.iconn}`}
                     ></i>
                   </div>
                 </div>
@@ -69,21 +75,21 @@ export default function Portoflo() {
             ))}
           </div>
         </div>
-
-        {selectedImg && (
-          <div
-            className={`${PortofloCss.modulclos}`}
-            onClick={() => setSelectedImg(null)}
-          >
-            <div
-              className={`${PortofloCss.modul}`}
-              onClick={(e) => e.stopPropagation()}
-            >
-              <img src={selectedImg} className={`${PortofloCss.modulImg}`} />
-            </div>
-          </div>
-        )}
       </section>
+
+      {/* MODAL HERE */}
+      <Modal
+        show={modalShow}
+        onHide={() => setModalShow(false)}
+        size="lg"
+        centered
+      >
+        <Modal.Body className="p-0">
+          {activeImg && (
+            <img className="img-fluid w-100" src={activeImg} alt="Selected" />
+          )}
+        </Modal.Body>
+      </Modal>
     </>
   );
 }
